@@ -1,0 +1,65 @@
+﻿[
+    {
+        "Chain":  "platform-health",
+        "Status":  "pass",
+        "Layer":  "backend",
+        "Detail":  "ready=ready inference=ok",
+        "Fixable":  false
+    },
+    {
+        "Chain":  "clinical-segmentation",
+        "Status":  "pass",
+        "Layer":  "inference+backend",
+        "Detail":  "task 46 completed",
+        "Fixable":  false
+    },
+    {
+        "Chain":  "clinical-quantification",
+        "Status":  "pass",
+        "Layer":  "backend",
+        "Detail":  "regions=78 total_vol=6624123.47",
+        "Fixable":  false
+    },
+    {
+        "Chain":  "research-features",
+        "Status":  "pass",
+        "Layer":  "backend+feature-service",
+        "Detail":  "feature_count=17 sample_count=20 extractor=png_basic+structured_metrics",
+        "Fixable":  false
+    },
+    {
+        "Chain":  "research-features-export",
+        "Status":  "pass",
+        "Layer":  "backend",
+        "Detail":  "csv bytes=3954",
+        "Fixable":  false
+    },
+    {
+        "Chain":  "literature-search",
+        "Status":  "pass",
+        "Layer":  "literature-service",
+        "Detail":  "hits=5 source=literature-service",
+        "Fixable":  false
+    },
+    {
+        "Chain":  "literature-qa",
+        "Status":  "pass",
+        "Layer":  "literature-service",
+        "Detail":  "source_count=3",
+        "Fixable":  false
+    },
+    {
+        "Chain":  "paper-outline",
+        "Status":  "pass",
+        "Layer":  "paper-agent-service",
+        "Detail":  "outline sections=7 runner=outline",
+        "Fixable":  false
+    },
+    {
+        "Chain":  "camyla-skeleton",
+        "Status":  "pass",
+        "Layer":  "paper-agent-service",
+        "Detail":  "runner_status=camyla_completed",
+        "Fixable":  false
+    }
+]

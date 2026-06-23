@@ -1,0 +1,44 @@
+﻿[
+    {
+        "Area":  "platform",
+        "Item":  "health/ready",
+        "Status":  "ready",
+        "Detail":  "{\"status\":\"ready\",\"checks\":{\"postgres\":{\"status\":\"ok\"},\"orthanc\":{\"status\":\"ok\",\"url\":\"http://127.0.0.1:8042\"},\"inference\":{\"status\":\"ok\",\"url\":\"http://127.0.0.1:8005\",\"mode\":\"real\",\"cli_resolved\":\"/root/ts-venv39/bin/TotalSegmentator\",\"cli_on_path\":true}},\"config\":{\"segmentation_service_url\":\"http://127.0.0.1:8005\",\"segmentation_fallback_stub\":false,\"ohif_viewer_base_url\":\"http://127.0.0.1:3003\",\"orthanc_url\":\"http://127.0.0.1:8042\"}}"
+    },
+    {
+        "Area":  "platform",
+        "Item":  "platform/status",
+        "Status":  "ok",
+        "Detail":  "fallback_stub=False"
+    },
+    {
+        "Area":  "clinical",
+        "Item":  "viewer/bootstrap",
+        "Status":  "PASS",
+        "Detail":  "dataSources=1"
+    },
+    {
+        "Area":  "clinical",
+        "Item":  "quantification/latest",
+        "Status":  "PASS",
+        "Detail":  "volume=6962435.02 regions=77"
+    },
+    {
+        "Area":  "research",
+        "Item":  "dataset members",
+        "Status":  "PASS",
+        "Detail":  "count=14"
+    },
+    {
+        "Area":  "literature",
+        "Item":  "search",
+        "Status":  "PASS",
+        "Detail":  "hits=20"
+    },
+    {
+        "Area":  "literature",
+        "Item":  "qa",
+        "Status":  "PASS",
+        "Detail":  "sources=5"
+    }
+]

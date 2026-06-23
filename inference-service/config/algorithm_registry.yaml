@@ -1,0 +1,86 @@
+# Algorithm registry — CT (production) + MRI (second sample chain, P0+)
+# Resolved by inference-service/registry.py; do not remove CT entries.
+
+algorithms:
+  - model_type: default_organ
+    modality: CT
+    engine: totalsegmentator
+    adapter: ct
+    enabled: true
+    description: TotalSegmentator default organ set (CT)
+
+  - model_type: total_organ
+    modality: CT
+    engine: totalsegmentator
+    adapter: ct
+    enabled: true
+    description: TotalSegmentator total task (CT)
+
+  - model_type: mri_brain_flair_3d
+    modality: MR
+    engine: nnunet_mri_brain
+    adapter: mri
+    enabled: true
+    description: "MRI sample #2: 3D FLAIR brain segmentation (P1 real weights)"
+
+  - model_type: us_mock_v1
+    modality: US
+    engine: us_mock
+    adapter: us
+    enabled: false
+    description: "P2 US protocol smoke (see docs/us-compatibility-plan.md)"
+
+  - model_type: us_thyroid_tn3k_nnunet
+    modality: US
+    body_part: THYROID
+    task_type: segmentation
+    engine: us_tn3k
+    adapter: us
+    segmenter: nnunet
+    enabled: true
+    supports_overlay: true
+    supports_report: true
+    supports_dicom_seg: false
+    input_mode: us_native_image
+    labels: [thyroid_nodule]
+    description: "TN3K thyroid US — nnUNet + optional YOLO (2D native JPG/PNG workbench)"
+
+  - model_type: us_thyroid_tn3k_mkunet
+    modality: US
+    body_part: THYROID
+    task_type: segmentation
+    engine: us_tn3k
+    adapter: us
+    segmenter: mkunet
+    enabled: true
+    supports_overlay: true
+    supports_report: true
+    supports_dicom_seg: false
+    input_mode: us_native_image
+    labels: [thyroid_nodule]
+    description: "TN3K thyroid US — MKUNet + optional YOLO (2D native JPG/PNG)"
+
+  - model_type: spine_seg_demo
+    modality: CT
+    engine: demo
+    adapter: ct
+    enabled: false
+    body_part: spine
+    task_type: segmentation
+    labels: [vertebra_L3, disc_L3_L4]
+    model_dir: ""
+    supports_dicom_seg: false
+    description: "Onboarding — ortho spine demo runner (enable after weights)"
+
+  - model_type: brain_lesion_demo
+    modality: MR
+    engine: brain_lesion
+    adapter: mri
+    enabled: true
+    runner_mode: demo_fallback
+    body_part: brain
+    task_type: segmentation
+    labels: [brain_lesion_demo]
+    model_dir: ""
+    supports_dicom_seg: false
+    description: "Brain lesion — real slot adapters/brain_lesion_adapter.py; demo until BRAIN_LESION_MODEL_DIR"

@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text-primary);
+  background: var(--color-bg-page);
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+textarea,
+select {
+  color: var(--color-input-text);
+  background: var(--color-input-bg);
+  border: 1px solid var(--color-input-border);
+  border-radius: var(--radius-sm);
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-text-muted);
+}
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+/* Shared table (clinical / research) */
+.ui-table-wrap {
+  overflow: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-elevated);
+}
+.ui-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+.ui-table thead th {
+  height: var(--table-header-height);
+  padding: 0 var(--space-md);
+  text-align: left;
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+  background: var(--color-bg-panel);
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+.ui-table tbody td {
+  height: var(--table-row-height);
+  padding: 0 var(--space-md);
+  border-bottom: 1px solid var(--color-border-light);
+  vertical-align: middle;
+}
+.ui-table tbody tr:hover {
+  background: var(--color-bg-hover);
+}
+.ui-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: 8px 14px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+}
+.ui-btn:disabled {
+  opacity: var(--btn-disabled-opacity);
+  cursor: not-allowed;
+}
+.ui-btn--primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+.ui-btn--primary:hover:not(:disabled) {
+  background: var(--btn-primary-hover);
+}
+.ui-btn--secondary {
+  background: var(--color-bg-elevated);
+  color: var(--color-text-secondary);
+  border-color: var(--btn-secondary-border);
+}
+.ui-btn--secondary:hover:not(:disabled) {
+  background: var(--color-bg-hover);
+}
+.ui-btn--ghost {
+  background: transparent;
+  color: var(--color-clinical-accent);
+  border: none;
+  padding: 4px 8px;
+}
+.ui-btn--ghost:hover:not(:disabled) {
+  background: var(--color-clinical-accent-soft);
+}
+.ui-btn--patient-primary {
+  background: var(--color-patient-accent);
+  color: #fff;
+}
+.ui-btn--patient-primary:hover:not(:disabled) {
+  background: var(--color-patient-accent-hover);
+}
+.ui-btn--research-primary {
+  background: var(--color-research-accent);
+  color: #fff;
+}
+.ui-btn--research-primary:hover:not(:disabled) {
+  background: var(--color-research-accent-hover);
+}
+
+.ui-msg-error {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  background: var(--color-msg-error-bg);
+  color: var(--color-error);
+  font-size: var(--font-size-sm);
+  border: 1px solid rgba(248, 113, 113, 0.25);
+}
+.ui-msg-loading {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}

@@ -1,0 +1,1 @@
+"""TN3K model definitions (vendored from external project, no Streamlit)."""

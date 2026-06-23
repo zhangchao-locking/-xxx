@@ -1,0 +1,26 @@
+{
+  "Name": "MIP-Orthanc",
+  "HttpPort": 8042,
+  "DicomPort": 4242,
+  "AuthenticationEnabled": true,
+  "RegisteredUsers": {
+    "orthanc": "orthanc"
+  },
+  "DicomWeb": {
+    "Enable": true,
+    "Root": "/dicom-web/",
+    "EnableWado": true,
+    "WadoRoot": "/wado",
+    "Ssl": false,
+    "QidoCaseSensitive": false
+  },
+  "Plugins": [
+    "/usr/share/orthanc/plugins",
+    "/usr/local/share/orthanc/plugins"
+  ],
+  "StorageDirectory": "/var/lib/orthanc/db",
+  "IndexDirectory": "/var/lib/orthanc/db",
+  "OverwriteInstances": true,
+  "RemoteAccessAllowed": true,
+  "DicomCheckModalityHost": false
+}

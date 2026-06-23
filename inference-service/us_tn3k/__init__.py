@@ -1,0 +1,1 @@
+"""TN3K thyroid US inference — platform-native (no Streamlit)."""
